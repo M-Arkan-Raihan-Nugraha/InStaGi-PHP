@@ -1,4 +1,4 @@
-<?php
+﻿<?php
 // Session aman (HttpOnly/SameSite/Secure + strict mode) — sekaligus memuat config.php.
 require_once 'includes/core/session.php';
 
@@ -166,7 +166,7 @@ require __DIR__ . '/includes/views/layout_head.php';
 
         <div class="action-buttons">
             <a href="<?= $whatsapp_url ?>" target="_blank" class="whatsapp-btn">
-                Hubungi WhatsApp untuk Konsultasi
+                Daftar Konsultasi Gizi & Pesan Katering Diet via WhatsApp
             </a>
             <button onclick="downloadPDF()" class="pdf-btn">
                 Simpan ke PDF

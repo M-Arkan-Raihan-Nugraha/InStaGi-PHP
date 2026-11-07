@@ -53,7 +53,7 @@ if (!defined('INSTAGI_APP_NAME')) {
 }
 if (!defined('INSTAGI_WA_NUMBER')) {
     // Format internasional tanpa tanda '+', contoh: 6281224948388
-    define('INSTAGI_WA_NUMBER', getenv('INSTAGI_WA_NUMBER') ?: '6281224948388');
+    define('INSTAGI_WA_NUMBER', getenv('INSTAGI_WA_NUMBER') ?: '6287818467422');
 }
 if (!defined('INSTAGI_WA_LABEL')) {
     define('INSTAGI_WA_LABEL', 'RS Paru dr. H. A. Rotinsulu');
