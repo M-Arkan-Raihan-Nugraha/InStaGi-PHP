@@ -91,8 +91,9 @@ foreach ($bestie_items as $item) {
                             $bestie_thumb = function_exists('instagi_galeri_thumb_url')
                                 ? instagi_galeri_thumb_url('bestie', $item['id'])
                                 : '/assets/bestie/' . $item['gambar'];
+                            $is_sold_out = !empty($item['sold_out']);
                             ?>
-                            <article class="bestie-card">
+                            <article class="bestie-card<?= $is_sold_out ? ' is-sold-out' : '' ?>">
                                 <div class="bestie-card-thumb"
                                      data-full="/assets/bestie/<?= htmlspecialchars($item['gambar'], ENT_QUOTES, 'UTF-8') ?>"
                                      data-title="<?= htmlspecialchars($item['judul'], ENT_QUOTES, 'UTF-8') ?>"
@@ -102,6 +103,11 @@ foreach ($bestie_items as $item) {
                                          alt="<?= htmlspecialchars($item['judul'] . ' - ' . $item['subjudul'], ENT_QUOTES, 'UTF-8') ?>"
                                          loading="lazy"
                                          decoding="async">
+                                    <?php if ($is_sold_out): ?>
+                                        <div class="bestie-sold-out-stamp" aria-label="Sold Out">
+                                            <span>SOLD OUT</span>
+                                        </div>
+                                    <?php endif; ?>
                                     <span class="bestie-badge bestie-badge-<?= htmlspecialchars($item['kategori'], ENT_QUOTES, 'UTF-8') ?>">
                                         <?= htmlspecialchars($item['kategori_label'], ENT_QUOTES, 'UTF-8') ?>
                                     </span>

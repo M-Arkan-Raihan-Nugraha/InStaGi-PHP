@@ -51,7 +51,8 @@ if (!function_exists('instagi_bestie_daftar')) {
      *   harga: string,
      *   wa: string,
      *   wa_text: string,
-     *   gambar: string
+     *   gambar: string,
+     *   sold_out?: bool
      * }>
      */
     function instagi_bestie_daftar()
@@ -208,6 +209,7 @@ if (!function_exists('instagi_bestie_daftar')) {
                 'wa'             => '6281214364730',
                 'wa_text'        => 'Halo Spirit Holiday Indonesia, saya tertarik dengan Open Trip Overland Bali - Lombok yang ada di Bestie InStaGi. Mohon info detail pendaftaran.',
                 'gambar'         => 'spirit-holiday-bali-lombok.webp',
+                'sold_out'       => true,
             ],
             [
                 'id'             => 'dago-wisata-bobotoh-singapore',
@@ -221,6 +223,7 @@ if (!function_exists('instagi_bestie_daftar')) {
                 'wa'             => '62811222056',
                 'wa_text'        => 'Halo Dago Wisata, saya ingin mendaftar promo Bobotoh Away Days Goes to Singapore via Bestie InStaGi. Mohon info ketersediaan seat.',
                 'gambar'         => 'dago-wisata-bobotoh-singapore.webp',
+                'sold_out'       => true,
             ],
         ];
     }

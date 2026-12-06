@@ -62,7 +62,11 @@ $bestie_list = instagi_bestie_list();
 cek(is_array($bestie_list), 'instagi_bestie_list mengembalikan array');
 cek(count($bestie_list) === count($items), 'Jumlah item list sama dengan jumlah item daftar');
 cek(isset($bestie_list['spirit-holiday-bali-lombok']), 'Kunci slug spirit-holiday-bali-lombok ada');
+cek(!empty($bestie_list['spirit-holiday-bali-lombok']['sold_out']), 'spirit-holiday-bali-lombok ditandai sold_out');
+cek(isset($bestie_list['dago-wisata-bobotoh-singapore']), 'Kunci slug dago-wisata-bobotoh-singapore ada');
+cek(!empty($bestie_list['dago-wisata-bobotoh-singapore']['sold_out']), 'dago-wisata-bobotoh-singapore ditandai sold_out');
 cek(isset($bestie_list['klinik-sunat-hd']), 'Kunci slug klinik-sunat-hd ada');
+cek(empty($bestie_list['klinik-sunat-hd']['sold_out']), 'klinik-sunat-hd tidak ditandai sold_out');
 cek(isset($bestie_list['gastio-bite-siomay-ayam']), 'Kunci slug gastio-bite-siomay-ayam ada');
 
 echo "\nTotal uji: $total | Lulus: $lulus | Gagal: " . ($total - $lulus) . "\n";

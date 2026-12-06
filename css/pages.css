@@ -978,6 +978,38 @@
     transform: scale(1.03);
 }
 
+/* Cap tanda SOLD OUT pada flyer mitra */
+.bestie-card.is-sold-out .bestie-card-thumb img {
+    filter: grayscale(35%) brightness(0.75);
+}
+
+.bestie-sold-out-stamp {
+    position: absolute;
+    inset: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    pointer-events: none;
+    z-index: 3;
+}
+
+.bestie-sold-out-stamp span {
+    display: inline-block;
+    padding: 6px 18px;
+    border: 3px solid #dc2626;
+    outline: 2px solid rgba(220, 38, 38, 0.35);
+    outline-offset: 2px;
+    border-radius: 6px;
+    background: rgba(255, 255, 255, 0.92);
+    color: #dc2626;
+    font-size: 1.15em;
+    font-weight: 800;
+    letter-spacing: 2.5px;
+    text-transform: uppercase;
+    transform: rotate(-12deg);
+    box-shadow: 0 4px 14px rgba(0, 0, 0, 0.28);
+}
+
 /* Badge Kategori */
 .bestie-badge {
     position: absolute;
